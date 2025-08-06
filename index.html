@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FairSplit - Roommate Task Splitter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏠 FairSplit</h1>
+    <p>Split tasks with your roommates fairly!</p>
+
+    <!-- Add Task Form -->
+    <div class="add-task">
+      <h2>Add a Task</h2>
+      <input type="text" id="taskName" placeholder="Enter task (e.g., Wash dishes)" />
+      <select id="assignedTo">
+        <option value="">Assign to</option>
+        <option value="JYOTHI">JYOTHI</option>
+        <option value="CHAITRA">CHAITRA</option>
+        <option value="SREE">SREE</option>
+      </select>
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- Task List -->
+    <div class="task-list">
+      <h2>Pending Tasks</h2>
+      <ul id="tasks"></ul>
+    </div>
+
+    <!-- Leaderboard -->
+    <div class="leaderboard">
+      <h2>Leaderboard 🏆</h2>
+      <ul id="leaderboard"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
